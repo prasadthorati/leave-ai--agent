@@ -1,0 +1,12 @@
+# FastAPI web framework
+fastapi
+uvicorn
+# OpenAI API client
+openai
+# Microsoft Graph API (requests for HTTP calls)
+requests
+# Environment variable loader
+python-dotenv
+# Excel file handling
+pandas
+openpyxl
